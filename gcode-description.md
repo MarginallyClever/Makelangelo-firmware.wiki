@@ -97,18 +97,6 @@ G02/G03 arcs
 
   change tool to nn
 
-**M17**
-
-  engage motors
-
-**M18**
-
-  disengage motors
-
-**M20**
-
-  list SD card contents
-
 **M42 Paa Sbb**
 
   Set digital pin aa to state bb (1 or 0).
