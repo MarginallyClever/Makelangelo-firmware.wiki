@@ -58,7 +58,11 @@
 
 **D22**
 
-  Sixi only.  report current step count for each axis
+  Sixi only.  Robot is at home position.  Calibrate sensors accordingly.
+
+**D23**
+
+  Sixi only.  Robot is at calibration position.  Calibrate sensors accordingly.
 
 **D40 Snn**
 
