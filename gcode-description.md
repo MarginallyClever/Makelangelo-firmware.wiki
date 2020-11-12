@@ -22,7 +22,7 @@
 
 **D11**
 
-  Polagraph only.  Makleangelo setup
+  _DEPRECATED SEE M502_ Polagraph only.  Makleangelo setup
 
 **D13 Znn**
 
@@ -58,7 +58,7 @@
 
 **D22**
 
-  Sixi only.  Robot is at home position.  Calibrate sensors accordingly.
+  _DEPRECATED SEE M502_ Sixi only.  Robot is at home position.  Calibrate sensors accordingly.
 
 **D23**
 
@@ -167,17 +167,17 @@ G02/G03 arcs
 
 **M500**
 
-  save home offsets
+  save settings
 
 **M501**
 
-  load home offsets
+  reload settings
 
 **M502**
 
-  reset the home offsets
+  factory reset
 
 **M503**
 
-  report the home offsets
+  report all settings
   
