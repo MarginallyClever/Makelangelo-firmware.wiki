@@ -1,4 +1,5 @@
-
+This is a list of all the GCODE that a Makelangelo robot understands.
+Any app that adheres to this API can successfully draw pictures on a Makelangelo robot.
 
 **D0 [Lnn] [Rnn] [Unn] [Vnn] [Wnn] [Tnn]**
 
